@@ -2,24 +2,42 @@
 
 Tasks in order. Each one should fit in one pull request.
 
-## Project basics
-
-- [ ] Run lint and unit tests on every pull request with GitHub Actions
-- [ ] Write the README: what it is, how to run it, and that the video stays on the device
-
 ## Hand tracking
 
+- [ ] Move hand detection out of `Camera` into a `useHandTracking` hook
 - [ ] Show on screen how many fingers each hand has extended
 - [ ] Draw the hand points over the video
 - [ ] Show which hand is the left one and which is the right one
+- [ ] Mirror the video and let the user choose the camera when there is more than one
 
-## Numbers
+## Recognition engine
 
-- [ ] Write down how each LSE number from 0 to 10 is signed, with its source, in `docs/numbers.md` (needs Eneritz)
-- [ ] Recognise the numbers made with one hand, with unit tests
-- [ ] Recognise the numbers made with two hands, with unit tests
-- [ ] Practice mode: the app asks for a number and checks your sign
+- [ ] Data model for a handshape: which fingers are extended, where the palm faces and where the hand is
+- [ ] Compare a detected hand with a handshape, with unit tests
+- [ ] Accept a sign only when it is held for a short time, so the result does not flicker
+- [ ] Tool to record samples of a hand as points only, never video, to use them in tests
+
+## Content
+
+- [ ] Numbers from 0 to 10, from the descriptions in `docs/signs/`
+- [ ] Fingerspelling alphabet: letters without movement first
+- [ ] Fingerspelling alphabet: letters with movement
+
+## Learning
+
+- [ ] Lessons that group signs
+- [ ] Practice mode: the app asks for a sign and checks it
+- [ ] Detailed feedback, for example "the thumb should be folded"
+- [ ] Save progress on the device and bring back the signs that need more practice
+
+## Quality and release
+
+- [ ] Set up Playwright with a fake camera that plays a recorded video
+- [ ] E2E test of the practice mode with the fake camera
+- [ ] Accessibility review of every page
+- [ ] Deploy to GitHub Pages
 
 ## Later
 
-- [ ] Move UI text to translation files, Spanish by default and English as second language
+- [ ] Train a small model with the recorded samples and compare it with the rules
+- [ ] Signs with movement

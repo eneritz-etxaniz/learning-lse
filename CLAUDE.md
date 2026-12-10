@@ -7,13 +7,12 @@ These rules apply to every change in this repository. Read them before starting 
 - Never commit or push to `main` or `pre`.
 - Always start from the latest `pre`.
 - Branch names: `feature/short-name` or `fix/short-name`, in English and kebab-case.
-- Open every pull request into `pre`. Never merge it: Eneritz reviews and merges.
+- Open every pull request into `pre`. Never merge it: the repository owner reviews and merges.
 - `pre` goes to `main` only after the E2E tests pass.
 
 ## Picking work
 
 - Tasks live in `docs/ROADMAP.md`. Take the first unchecked task that is not already in an open pull request.
-- Skip tasks marked `(needs Eneritz)`.
 - Mark the task as done in `docs/ROADMAP.md` in the same pull request.
 - If there are 3 or more open pull requests waiting for review, do not open a new one.
 - One task per session. Keep it small enough to review in a few minutes.
@@ -55,7 +54,7 @@ These rules apply to every change in this repository. Read them before starting 
 ## Code
 
 - TypeScript in strict mode. No `any`.
-- Short comments that explain what a part does are welcome, like in the existing code. Eneritz uses them to learn and review.
+- Short comments that explain what a part does are welcome, like in the existing code. They make the code easier to learn from and review.
 - Logic in `src/domain/` always has unit tests with Vitest.
 - Keep files and components small.
 
@@ -65,5 +64,8 @@ A web app to learn Spanish Sign Language (LSE) with the webcam.
 
 - Stack: Vite, React, TypeScript, MediaPipe Tasks Vision for hand tracking, Vitest.
 - Everything runs in the browser. The video never leaves the user's computer.
-- Never invent how a sign is made. How each LSE sign looks must come from a source Eneritz has confirmed. Tasks that need this are marked `(needs Eneritz)`.
-- Once the translation files exist, UI text lives there, never hardcoded. Spanish is the default language.
+- Never invent how a sign is made. Only use signs already described in `docs/signs/` with their source. Do not write new sign descriptions.
+- Every pull request passes lint and unit tests in GitHub Actions. If the workflow does not exist yet, add it first.
+- The README always says what the app does, how to run it, and that the video stays on the device. Update it when that changes.
+- UI text lives in translation files, never hardcoded. Spanish is the default language, English the second one.
+- Accessible design: good contrast, large readable text, clear buttons, and every action can be done with the keyboard.
