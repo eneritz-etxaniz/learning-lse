@@ -4,7 +4,7 @@ Tasks in order. Each one should fit in one pull request.
 
 ## Hand tracking
 
-- [ ] Move hand detection out of `Camera` into a `useHandTracking` hook
+- [x] Move hand detection out of `Camera` into a `useHandTracking` hook
 - [ ] Show on screen how many fingers each hand has extended
 - [ ] Draw the hand points over the video
 - [ ] Show which hand is the left one and which is the right one
