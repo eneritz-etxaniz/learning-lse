@@ -62,8 +62,8 @@ These rules apply to every change in this repository. Read them before starting 
 
 A web app to learn Spanish Sign Language (LSE) with the webcam.
 
-- Stack: Vite, React, TypeScript, MediaPipe Tasks Vision for hand tracking, Vitest.
-- Everything runs in the browser. The video never leaves the user's computer.
+- Stack: Vite, React, TypeScript, MediaPipe Tasks Vision for hand and face tracking, Vitest.
+- Everything runs in the browser. The video never leaves the user's computer, and neither do the hand or face points.
 - Never invent how a sign is made. Only use signs already described in `docs/signs/` with their source. Do not write new sign descriptions.
 - Every pull request passes lint and unit tests in GitHub Actions. If the workflow does not exist yet, add it first.
 - The README always says what the app does, how to run it, and that the video stays on the device. Update it when that changes.
