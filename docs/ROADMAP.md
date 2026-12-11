@@ -17,6 +17,12 @@ Tasks in order. Each one should fit in one pull request.
 - [ ] Accept a sign only when it is held for a short time, so the result does not flicker
 - [ ] Tool to record samples of a hand as points only, never video, to use them in tests
 
+## Face
+
+- [ ] Detect the face with MediaPipe and draw its points, like the hands
+- [ ] Know where the hand is compared to the face: forehead, eyes, mouth, chin or chest
+- [ ] Add the position compared to the face to the handshape data model
+
 ## Content
 
 - [ ] Numbers from 0 to 10, from the descriptions in `docs/signs/`
@@ -41,3 +47,4 @@ Tasks in order. Each one should fit in one pull request.
 
 - [ ] Train a small model with the recorded samples and compare it with the rules
 - [ ] Signs with movement
+- [ ] Recognise basic facial expressions, like raised or frowned eyebrows, for the non-manual parts of a sign
