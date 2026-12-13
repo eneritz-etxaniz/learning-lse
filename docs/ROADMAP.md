@@ -2,9 +2,13 @@
 
 Tasks in order. Each one should fit in one pull request.
 
+## Texts
+
+- [ ] Move every text the user sees into a Spanish translation file, ready to add English later
+
 ## Hand tracking
 
-- [ ] Move hand detection out of `Camera` into a `useHandTracking` hook
+- [x] Move hand detection out of `Camera` into a `useHandTracking` hook
 - [ ] Show on screen how many fingers each hand has extended
 - [ ] Draw the hand points over the video
 - [ ] Show which hand is the left one and which is the right one

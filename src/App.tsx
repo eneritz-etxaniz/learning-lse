@@ -7,9 +7,9 @@ function App() {
     <>
       <section id="center">
         <div>
-          <h1>Learning LSE</h1>
+          <h1>Aprende LSE</h1>
           <p>
-            A platform for learning Spanish Sign Language
+            Una plataforma para aprender lengua de signos española
           </p>
         </div>
       </section>
