@@ -2,6 +2,10 @@
 
 Tasks in order. Each one should fit in one pull request.
 
+## Texts
+
+- [ ] Move every text the user sees into a Spanish translation file, ready to add English later
+
 ## Hand tracking
 
 - [x] Move hand detection out of `Camera` into a `useHandTracking` hook
