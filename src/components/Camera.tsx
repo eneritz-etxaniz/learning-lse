@@ -39,14 +39,14 @@ export function Camera() {
     }, []);
 
     if (cameraFailed || failed) {
-        return <p>We need access to your camera to practise signs.</p>;
+        return <p>Necesitamos acceso a tu cámara para practicar los signos.</p>;
     }
 
     const loading = !cameraOn || !ready;
 
     return (
         <>
-            {loading && <p>Starting camera…</p>}
+            {loading && <p>Encendiendo la cámara…</p>}
             <video
                 ref={videoRef}
                 autoPlay
@@ -54,7 +54,7 @@ export function Camera() {
                 muted
                 style={{ display: loading ? 'none' : 'block' }}
             />
-            {!loading && <p><b>Hands detected:</b> {hands.length}</p>}
+            {!loading && <p><b>Manos detectadas:</b> {hands.length}</p>}
         </>
     );
 }
