@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { useHandTracking } from '../hooks/useHandTracking';
+import { texts } from '../i18n/texts';
 
 export function Camera() {
     const videoRef = useRef<HTMLVideoElement>(null);
@@ -39,14 +40,14 @@ export function Camera() {
     }, []);
 
     if (cameraFailed || failed) {
-        return <p>Necesitamos acceso a tu cámara para practicar los signos.</p>;
+        return <p>{texts.camera.needsAccess}</p>;
     }
 
     const loading = !cameraOn || !ready;
 
     return (
         <>
-            {loading && <p>Encendiendo la cámara…</p>}
+            {loading && <p>{texts.camera.starting}</p>}
             <video
                 ref={videoRef}
                 autoPlay
@@ -54,7 +55,7 @@ export function Camera() {
                 muted
                 style={{ display: loading ? 'none' : 'block' }}
             />
-            {!loading && <p><b>Manos detectadas:</b> {hands.length}</p>}
+            {!loading && <p><b>{texts.camera.handsDetected}</b> {hands.length}</p>}
         </>
     );
 }

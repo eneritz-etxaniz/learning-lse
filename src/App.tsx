@@ -1,5 +1,6 @@
 import './App.css';
 import { Camera } from './components/Camera';
+import { texts } from './i18n/texts';
 
 function App() {
 
@@ -7,10 +8,8 @@ function App() {
     <>
       <section id="center">
         <div>
-          <h1>Aprende LSE</h1>
-          <p>
-            Una plataforma para aprender lengua de signos española
-          </p>
+          <h1>{texts.app.title}</h1>
+          <p>{texts.app.subtitle}</p>
         </div>
       </section>
       <Camera />
