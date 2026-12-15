@@ -10,7 +10,7 @@ Tasks in order. Each one should fit in one pull request.
 
 - [x] Move hand detection out of `Camera` into a `useHandTracking` hook
 - [ ] Show on screen how many fingers each hand has extended
-- [ ] Draw the hand points over the video
+- [x] Draw the hand points over the video
 - [ ] Show which hand is the left one and which is the right one
 - [ ] Mirror the video and let the user choose the camera when there is more than one
 

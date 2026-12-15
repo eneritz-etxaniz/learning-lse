@@ -1,3 +1,4 @@
+import { HandPoints } from './HandPoints';
 import { useEffect, useRef, useState } from 'react';
 import { useHandTracking } from '../hooks/useHandTracking';
 
@@ -44,17 +45,20 @@ export function Camera() {
 
     const loading = !cameraOn || !ready;
 
+    // The hand points sit on top of the video, in the same box
     return (
-        <>
+        <div className="camera">
+            <HandPoints hands={hands} videoRef={videoRef} />
             {loading && <p>Encendiendo la cámara…</p>}
             <video
                 ref={videoRef}
                 autoPlay
                 playsInline
                 muted
+                className="camera-video"
                 style={{ display: loading ? 'none' : 'block' }}
             />
             {!loading && <p><b>Manos detectadas:</b> {hands.length}</p>}
-        </>
+        </div>
     );
 }

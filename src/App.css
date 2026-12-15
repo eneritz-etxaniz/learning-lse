@@ -182,3 +182,22 @@
     border-right-color: var(--border);
   }
 }
+
+/* Video with the hand points drawn on top */
+.camera {
+  position: relative;
+  width: min(100%, 640px);
+  margin: 0 auto;
+}
+
+.camera-video {
+  width: 100%;
+}
+
+.hand-points {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  pointer-events: none;
+}
