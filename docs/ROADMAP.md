@@ -16,7 +16,7 @@ Tasks in order. Each one should fit in one pull request.
 
 ## Recognition engine
 
-- [ ] Data model for a handshape: which fingers are extended, where the palm faces and where the hand is
+- [x] Data model for a handshape: which fingers are extended, where the palm faces and where the hand is
 - [ ] Compare a detected hand with a handshape, with unit tests
 - [ ] Accept a sign only when it is held for a short time, so the result does not flicker
 - [ ] Tool to record samples of a hand as points only, never video, to use them in tests
